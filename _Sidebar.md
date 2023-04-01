@@ -1,2 +1,2 @@
 * [[第一个目录]]
-  * [[home|mytest.md]]
+  * [[home|about/mytest.md]]
