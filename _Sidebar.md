@@ -1,2 +1,2 @@
 * [[第一个目录]]
-  * [testdir]（home.md）
+  * [home.md](http://baidu.com)
